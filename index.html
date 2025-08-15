@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>SportMax - Loja Esportiva</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <nav class="menu-principal">
+    <img id="logog" src="logo.png" height="150px" width="150px" alt="">
+    <ul>
+      <li><a href="index.html">Início</a></li>
+      <li><a href="contato.html">Contato</a></li>
+      <li><a href="cadastro.html">Cadastro</a></li>
+    </ul>
+    <!-- Ícone Carrinho -->
+    <div class="cart-icon" onclick="toggleCart()">
+      🛒 <span id="cart-count">0</span>
+    </div>
+  </nav>
+
+  <!-- Painel do Carrinho -->
+  <div id="cart-panel" class="cart-panel">
+    <h2>Carrinho de Compras</h2>
+    <div id="cart-items"></div>
+    <p class="total">Total: R$ <span id="cart-total">0.00</span></p>
+    <button onclick="checkout()">Finalizar Compra</button>
+  </div>
+  </nav>
+  <header id="ft">
+    <div><img id="homem" class="tee" src="corredor-homem-de-corrida-do-atleta-38215031.webp" alt=""></div>
+    <div><img id="mulher" class="tee" src="mulher-em-forma-correndo-ao-ar-livre_23-2150255850.avif" alt=""></div>
+    <div><img id="crianca" class="tee" src="asian-little-daughter-is-running-in-the-stadium-to-2022-10-20-19-52-51-utc-1-690x515.jpg" alt=""></div>
+    <div><img id="garrafa" class="tee" src="vn-11134202-7qukw-lewdavdxzslmfc.jpg" alt=""></div>
+  </header>
+
+  <nav>
+    <button class="tab-btn active" onclick="showCategory('masculino')">Masculino</button>
+    <button class="tab-btn" onclick="showCategory('feminino')">Feminino</button>
+    <button class="tab-btn" onclick="showCategory('infantil')">Infantil</button>
+    <button class="tab-btn" onclick="showCategory('acessorios')">Acessórios</button>
+  </nav>
+
+  <div class="container">
+
+    <!-- Homem -->
+    <div id="masculino" class="products active">
+      <div class="product-card"><img src="camiseta-masculina-mizuno-dry-fit-energy-1.webp" alt=""><div class="product-info"><h3>Camiseta Dry-Fit</h3><p>R$ 59,90</p></div></div>
+      <div class="product-card"><img src="bermuda-de-corrida-poliester-shorts-esportivo-masc-aka-panda-capa.png" alt=""><div class="product-info"><h3>Shorts Esportivo</h3><p>R$ 79,90</p></div></div>
+      <div class="product-card"><img src="48418_calca-masculina-moletom-basica-cinza_m3_638086042511096053.webp" alt=""><div class="product-info"><h3>Calça Moletom</h3><p>R$ 99,90</p></div></div>
+      <div class="product-card"><img src="br-11134207-7r98o-m7bgllwwf8aaad.jpg" alt=""><div class="product-info"><h3>Jaqueta Corta-Vento</h3><p>R$ 149,90</p></div></div>
+      <div class="product-card"><img src="conjunto.jpg" alt=""><div class="product-info"><h3> Cojunto Regata Treino</h3><p>R$ 39,90</p></div></div>
+      <div class="product-card"><img src="tenis.jpg" alt=""><div class="product-info"><h3>Tênis Corrida</h3><p>R$ 199,90</p></div></div>
+      <div class="product-card"><img src="bone.jpg" alt=""><div class="product-info"><h3>Boné Esportivo</h3><p>R$ 49,90</p></div></div>
+      <div class="product-card"><img src="meia.jpg" alt=""><div class="product-info"><h3>Meias Esportivas</h3><p>R$ 19,90</p></div></div>
+      <div class="product-card"><img src="cueca.jpg" alt=""><div class="product-info"><h3>Cuecas Esportivas</h3><p>R$ 149,90</p></div></div>
+      <div class="product-card"><img src="camisater.avif" alt=""><div class="product-info"><h3>Meias Esportivas</h3><p>R$ 139,56</p></div></div>
+    </div>
+
+    <!-- Feminino -->
+    <div id="feminino" class="products">
+      <div class="product-card"><img src="calca-legging-feminina-adulto-train-elastic-ll-tr280152-fila-cinza-mescla-6489ed47e17c2.jpg" alt=""><div class="product-info"><h3>Legging Feminina</h3><p>R$ 99,90</p></div></div>
+      <div class="product-card"><img src="topesportivo.webp" alt=""><div class="product-info"><h3>Top Esportivo</h3><p>R$ 59,90</p></div></div>
+      <div class="product-card"><img src="Camiseta_Dry-Fit.jpg" alt=""><div class="product-info"><h3>Camiseta Dry-Fit</h3><p>R$ 54,90</p></div></div>
+      <div class="product-card"><img src="Shorts Feminino.avif" alt=""><div class="product-info"><h3>Shorts Feminino</h3><p>R$ 74,90</p></div></div>
+      <div class="product-card"><img src="Jaqueta_Corta-Vento.jpg" alt=""><div class="product-info"><h3>Jaqueta Corta-Vento</h3><p>R$ 159,90</p></div></div>
+      <div class="product-card"><img src="VestidoEsportivo.jpg" alt=""><div class="product-info"><h3>Vestido Esportivo</h3><p>R$ 129,90</p></div></div>
+      <div class="product-card"><img src="SaiaEsportiva.jpg" alt=""><div class="product-info"><h3>Saia Esportiva</h3><p>R$ 89,90</p></div></div>
+      <div class="product-card"><img src="Meias_Coloridas.jpg" alt=""><div class="product-info"><h3>Meias Coloridas</h3><p>R$ 24,90</p></div></div>
+    </div>
+
+    <!-- Infantil -->
+    <div id="infantil" class="products">
+      <div class="product-card"><img src="KitEsportivoInfantil.webp" alt=""><div class="product-info"><h3>Kit Esportivo Infantil</h3><p>R$ 89,90</p></div></div>
+      <div class="product-card"><img src="CamisetaInfantil.jpg" alt=""><div class="product-info"><h3>Camiseta Infantil</h3><p>R$ 39,90</p></div></div>
+      <div class="product-card"><img src="ShortsInfantil.webp" alt=""><div class="product-info"><h3>Shorts Infantil</h3><p>R$ 49,90</p></div></div>
+      <div class="product-card"><img src="MoletomInfantil.webp" alt=""><div class="product-info"><h3>Moletom Infantil</h3><p>R$ 99,90</p></div></div>
+      <div class="product-card"><img src="tenisinfantil.webp" alt=""><div class="product-info"><h3>Tênis Infantil</h3><p>R$ 149,90</p></div></div>
+      <div class="product-card"><img src="GorroInfantil.webp" alt=""><div class="product-info"><h3>Gorro Infantil</h3><p>R$ 29,90</p></div></div>
+      <div class="product-card"><img src="Meias Infantis.jpg" alt=""><div class="product-info"><h3>Meias Infantis</h3><p>R$ 19,90</p></div></div>
+      <div class="product-card"><img src="JaquetaInfantil.webp" alt=""><div class="product-info"><h3>Jaqueta Infantil</h3><p>R$ 129,90</p></div></div>
+    </div>
+
+    <!-- Acessórios gays -->
+    <div id="acessorios" class="products">
+      <div class="product-card"><img src="GarrafaTérmica.jpg" alt=""><div class="product-info"><h3>Garrafa Térmica</h3><p>R$ 39,90</p></div></div>
+      <div class="product-card"><img src="BolsaAcademia.jpg" alt=""><div class="product-info"><h3>Bolsa Academia</h3><p>R$ 99,90</p></div></div>
+      <div class="product-card"><img src="Toalha Esportiva.webp" alt=""><div class="product-info"><h3>Toalha Esportiva</h3><p>R$ 29,90</p></div></div>
+      <div class="product-card"><img src="Caneleira.webp" alt=""><div class="product-info"><h3>Caneleira</h3><p>R$ 59,90</p></div></div>
+      <div class="product-card"><img src="LuvasAcademia.jpg" alt=""><div class="product-info"><h3>Luvas Academia</h3><p>R$ 49,90</p></div></div>
+      <div class="product-card"><img src="FaixaEsportiva.jpg" alt=""><div class="product-info"><h3>Faixa Esportiva</h3><p>R$ 19,90</p></div></div>
+      <div class="product-card"><img src="SuporteCelularBraço.webp" alt=""><div class="product-info"><h3>Suporte Celular Braço</h3><p>R$ 34,90</p></div></div>
+      <div class="product-card"><img src="ÓculosEsportivo.webp" alt=""><div class="product-info"><h3>Óculos Esportivo</h3><p>R$ 79,90</p></div></div>
+    </div>
+
+  </div>
+
+  <script>
+    function showCategory(categoryId) {
+      const buttons = document.querySelectorAll('.tab-btn');
+      const sections = document.querySelectorAll('.products');
+
+      buttons.forEach(btn => btn.classList.remove('active'));
+      sections.forEach(sec => sec.classList.remove('active'));
+
+      document.querySelector(`[onclick="showCategory('${categoryId}')"]`).classList.add('active');
+      document.getElementById(categoryId).classList.add('active');
+    }
+    let cart = [];
+let cartCount = document.getElementById("cart-count");
+let cartItemsContainer = document.getElementById("cart-items");
+let cartTotal = document.getElementById("cart-total");
+let cartPanel = document.getElementById("cart-panel");
+
+function addToCart(name, price) {
+  let product = cart.find(item => item.name === name);
+  if (product) {
+    product.quantity++;
+  } else {
+    cart.push({ name, price, quantity: 1 });
+  }
+  updateCart();
+}
+
+function removeFromCart(name) {
+  cart = cart.filter(item => item.name !== name);
+  updateCart();
+}
+
+function updateCart() {
+  cartItemsContainer.innerHTML = "";
+  let total = 0;
+  cart.forEach(item => {
+    let itemTotal = item.price * item.quantity;
+    total += itemTotal;
+    cartItemsContainer.innerHTML += `
+      <div class="cart-item">
+        <span>${item.name} x${item.quantity}</span>
+        <span>R$ ${itemTotal.toFixed(2)}</span>
+        <button onclick="removeFromCart('${item.name}')">X</button>
+      </div>
+    `;
+  });
+  cartCount.innerText = cart.length;
+  cartTotal.innerText = total.toFixed(2);
+}
+
+function toggleCart() {
+  cartPanel.classList.toggle("open");
+}
+
+function checkout() {
+  if (cart.length === 0) {
+    alert("Seu carrinho está vazio!");
+    return;
+  }
+  alert("Compra finalizada!");
+  cart = [];
+  updateCart();
+  toggleCart();
+}
+// Adiciona botão "Adicionar ao Carrinho" para todos os produtos
+document.querySelectorAll('.product-card').forEach(card => {
+  const name = card.querySelector('h3').innerText;
+  const priceText = card.querySelector('p').innerText.replace('R$','').replace(',','.');
+  const price = parseFloat(priceText);
+
+  const btn = document.createElement('button');
+  btn.innerText = "Adicionar ao Carrinho";
+  btn.onclick = () => addToCart(name, price);
+
+  card.querySelector('.product-info').appendChild(btn);
+});
+
+  </script>
+
+</body>
+
+</html>
+
